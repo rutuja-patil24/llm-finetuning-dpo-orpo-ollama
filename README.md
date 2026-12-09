@@ -101,6 +101,5 @@ Open a notebook in Google Colab, select a GPU runtime (**Runtime → Change runt
 
 🔗 **See also:** [llm-finetuning-unsloth](https://github.com/rutuja-patil24/llm-finetuning-unsloth): full fine-tuning, LoRA, preference RL, GRPO reasoning training and continued pretraining of small LLMs
 
-<sub>Built as part of CMPE 258 (Deep Learning) · MS Software Engineering · San José State University · Spring 2025</sub>
 
 </div>
